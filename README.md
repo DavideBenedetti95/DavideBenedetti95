@@ -1,27 +1,20 @@
-![](https://komarev.com/ghpvc/?username=DavideBenedetti95&color=blueviolet)
+![Davide Benedetti — Web Developer · CRM & Automation · Roma, Italia](./roma.svg)
 
-<h1 align="center">Ciao e Benvenuto sul mio profilo <img src="https://github.com/abdoachhoubi/abdoachhoubi/blob/main/gifs/Hi.gif" width="30"><h1/>
+Sono Davide, web developer in [Xonex](https://www.xonex.it/). Sviluppo siti WordPress, custom, e-commerce e integrazioni con CRM e Gestionali.
 
-<p align="center">
-Sono un Web Developer, le mie competenze puoi trovarle qui sotto insieme ai miei contatti e i progetti che sto portando avanti. Buon Proseguimento :star_struck: <br> 
-</p>
+<details>
+<summary><strong>Il mio stack, nel dettaglio</strong></summary>
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Qualche info :
-- 🔭 Lavoro presso Xonex Web Agency
+- **Web** · PHP, JavaScript, MySQL, Laravel, React, Vite
+- **WordPress** · WooCommerce, ACF Pro, WPML, plugin su misura, WP-CLI
+- **Integrazioni** · API REST, webhook, GoHighLevel, WhatsApp
+- **Tracking e SEO** · Google Tag Manager, GA4, SEO tecnica
+- **Infrastruttura** · VPS, Plesk, Cloudflare, DNS, Git
 
-- 🌱 PHP Developer - Wordpress / WooCommerce Enjoyer.
+</details>
 
-## 🛠 Front End Skills
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,bootstrap,tailwind,react)](https://skillicons.dev)
+## Fuori dall’ufficio
 
-## 🛠 Back End Skills
-[![My Skills](https://skillicons.dev/icons?i=php,laravel,mysql)](https://skillicons.dev)
+A quanto pare, anche quando gioco finisco per costruire cataloghi.
 
-## 🛠 Tools 
-[![My Skills](https://skillicons.dev/icons?i=git,github,bash,vite)](https://skillicons.dev)
-
-## 🖥️ CMS
-[![My Skills](https://skillicons.dev/icons?i=wordpress)](https://skillicons.dev)
-
-## ✨ CodeWars 
-![Codewars](https://github.r2v.ch/codewars?user=IIDadoII&name=true&top_languages=true&stroke=%23b362ff&theme=purple_dark)
+Con [**Warframe Arsenal**](https://github.com/DavideBenedetti95/warframe-arsenal) puoi filtrare le armi per Mastery Rank e scoprire dove trovare i componenti che ti mancano. L’ho scritto in **React** con **Vite**.
