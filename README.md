@@ -1,4 +1,4 @@
-![Davide Benedetti — Web Developer · CRM & Automation · Roma, Italia](./roma.svg)
+![Davide Benedetti — Web Developer · CRM & Automation · Roma, Italia](./media/roma.svg)
 
 Sono Davide, web developer in [Xonex](https://www.xonex.it/). Sviluppo siti WordPress, custom, e-commerce e integrazioni con CRM e Gestionali.
 
